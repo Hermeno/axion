@@ -87,7 +87,7 @@ button, input, textarea { font: inherit; }
 .projects { display: grid; grid-template-columns: 1fr 1fr; gap: 30px; margin-top: 61px; }
 .project { align-items: flex-start; padding: 35px 30px 35px 20px; }
 .project p { margin-top: 10px; line-height: 26px; }
-.project .link { display: inline-block; margin-top: 12px; color: #ec4e1d; }
+.project .link { display: inline-block; margin: 12px 24px 0 0; color: #ec4e1d; word-break: break-all; }
 
 /* Sobre */
 .cols { display: grid; grid-template-columns: 561fr 349fr 260fr; }
