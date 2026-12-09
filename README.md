@@ -4,7 +4,7 @@
 
 ## 🚀 Deploy Rápido
 
-Cada push para `main` publica automaticamente no Vercel (axion-five-pink.vercel.app).
+Cada push para `main` publica automaticamente na Render: https://herminio-macamo.onrender.com
 
 ### Vercel (Recomendado)
 ```bash
