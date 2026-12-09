@@ -16,19 +16,21 @@ vercel
 ### 3. Teste o Formulário
 - Acesse seu domínio Vercel
 - Preencha o formulário de contacto
-- Email será enviado para `herminiomacamo6@gmail.com`
+- O seu programa de email abre com a mensagem pronta para `herminiomacamo6@gmail.com`
 
 ---
 
 ## Como Funciona?
 
-O formulário usa **Web3Forms** (serviço gratuito) para enviar emails sem backend. Tudo funciona no navegador do utilizador.
+O formulário não precisa de servidor: ao enviar, abre o email do visitante com a mensagem pronta. Cada push para `main` no GitHub publica o site automaticamente.
 
 ## Estrutura
 ```
 axion/
-├── index.html          (Página principal)
-├── code.html           (Página secundária)
+├── index.html          (Página única)
+├── css/style.css
+├── js/main.js
+├── img/hero.jpg
 └── .git/
 ```
 

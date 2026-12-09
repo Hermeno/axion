@@ -1,8 +1,10 @@
 # Hermínio Macamo - Portfolio
 
-**Website pessoal - Arquitecto de Design & Programação**
+**Website pessoal - Engenheiro de Software**
 
 ## 🚀 Deploy Rápido
+
+Cada push para `main` publica automaticamente no Vercel (axion-five-pink.vercel.app).
 
 ### Vercel (Recomendado)
 ```bash
@@ -18,8 +20,7 @@ vercel
 ## 📋 Funcionalidades
 
 ✅ Página responsiva (Mobile, Tablet, Desktop)  
-✅ Dark mode automático  
-✅ Formulário de contacto funcional  
+✅ Formulário de contacto (abre o email do visitante com a mensagem pronta)  
 ✅ Links de WhatsApp e Email  
 ✅ Portfolio com experiência profissional  
 ✅ Secção de skills técnicas
@@ -34,8 +35,10 @@ vercel
 
 ```
 axion/
-├── index.html           (Página principal)
-├── code.html            (Página secundária)
+├── index.html           (Página única)
+├── css/style.css        (Estilos, sem frameworks)
+├── js/main.js           (Formulários)
+├── img/hero.jpg         (Foto do topo, Unsplash)
 ├── VERCEL_SETUP.md      (Instruções de deploy)
 └── .git/
 ```
@@ -43,9 +46,10 @@ axion/
 ## ⚡ Stack
 
 - **HTML5** - Estrutura semântica
-- **CSS3** - Tailwind (CDN)
+- **CSS3** - css/style.css, sem frameworks
+- **Fontes** - Montserrat e Lato (Google Fonts)
 - **JavaScript** - Vanilla ES6
-- **Email**: Web3Forms (grátis)
+- **Formulário** - mailto, sem backend
 
 ## 🔐 Segurança
 
@@ -55,5 +59,5 @@ axion/
 
 ---
 
-**Versão**: 1.0  
-**Última atualização**: 14 de Abril de 2026
+**Versão**: 2.0  
+**Última atualização**: 9 de Dezembro de 2026
